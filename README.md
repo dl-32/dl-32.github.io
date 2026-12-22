@@ -1,6 +1,6 @@
 # Quest Tracker — Rutinitas, Poin, & Keuangan
 
-Aplikasi web pribadi bergaya *quest/gamification* untuk mencatat **rutinitas harian**, **pekerjaan**, **hadiah**, serta **arus kas (pemasukan & pengeluaran)** secara praktis. Dirancang dengan tampilan gelap (*dark mode*), responsif untuk layar *smartphone* maupun *desktop*, serta berjalan penuh di sisi klien (*client-side*) menggunakan `localStorage` dan file master `data.json`.
+Aplikasi web pribadi bergaya *quest/gamification* untuk mencatat **rutinitas harian**, **pekerjaan**, **hadiah**, serta **arus kas (pemasukan & pengeluaran)** secara praktis. Dirancang dengan tampilan gelap (*dark mode*), responsif untuk layar *smartphone* maupun *desktop*, serta berjalan penuh di sisi klien (*client-side*) menggunakan `localStorage` dan file master `data-demo.json`.
 
 **Live Demo:** <https://dl-32.github.io/>
 
@@ -25,7 +25,7 @@ Aplikasi web pribadi bergaya *quest/gamification* untuk mencatat **rutinitas har
   * Filter tampilan **`Aktivitas`** (daftar transaksi) dan **`Rekap Nilai`** (total masuk & keluar).
   * Filter periode: `1 Minggu`, `1 Bulan`, `1 Tahun` (dikelompokkan per bulan), dan `Pilih Tanggal` (rentang kustom).
 * **Manajemen Data (`localStorage` + JSON)**
-  * Pemuatan awal otomatis dari `./data.json`.
+  * Pemuatan awal otomatis dari `./data-demo.json`.
   * Penyimpanan lokal otomatis di browser (`quest_tracker_state_v1`).
   * Fitur **Export JSON** dan **Import JSON** untuk cadangan (*backup*) dan pemulihan data lintas perangkat.
 
@@ -36,7 +36,7 @@ Aplikasi web pribadi bergaya *quest/gamification* untuk mencatat **rutinitas har
 ```text
 dl-32.github.io/
 ├── index.html
-├── data.json
+├── data-demo.json
 ├── README.md
 ├── image/
 │   └── quest-tracker-32x32.png
@@ -57,7 +57,7 @@ dl-32.github.io/
 
 ## 🚀 Cara Menjalankan Secara Lokal
 
-Karena aplikasi membaca `./data.json` menggunakan `fetch()`, jalankan melalui *local web server* (jangan membuka `index.html` secara langsung lewat protokol `file://`):
+Karena aplikasi membaca `./data-demo.json` menggunakan `fetch()`, jalankan melalui *local web server* (jangan membuka `index.html` secara langsung lewat protokol `file://`):
 
 1. Buka folder proyek di **VS Code**.
 2. Jalankan ekstensi **Live Server** (klik kanan `index.html` → *Open with Live Server*).
@@ -71,13 +71,13 @@ Karena aplikasi membaca `./data.json` menggunakan `fetch()`, jalankan melalui *l
 
 ---
 
-## 🔄 Memperbarui `data.json` di GitHub Pages
+## 🔄 Memperbarui `data-demo.json` di GitHub Pages
 
-Aplikasi menyimpan perubahan di `localStorage` browser setelah pemuatan pertama. Jika Anda memperbarui file `data.json` langsung di repositori GitHub:
+Aplikasi menyimpan perubahan di `localStorage` browser setelah pemuatan pertama. Jika Anda memperbarui file `data-demo.json` langsung di repositori GitHub:
 
 1. Buka <https://dl-32.github.io/>.
-2. Gunakan tombol **Import JSON** untuk memuat file `data.json` terbaru, **atau**
-3. Hapus *key* `quest_tracker_state_v1` pada `localStorage` (melalui DevTools → *Application* → *Local Storage*) lalu *refresh* halaman agar aplikasi memuat ulang dari `./data.json`.
+2. Gunakan tombol **Import JSON** untuk memuat file `data-demo.json` terbaru, **atau**
+3. Hapus *key* `quest_tracker_state_v1` pada `localStorage` (melalui DevTools → *Application* → *Local Storage*) lalu *refresh* halaman agar aplikasi memuat ulang dari `./data-demo.json`.
 
 ---
 
