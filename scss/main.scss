@@ -1,0 +1,609 @@
+// =========================================
+// 1. Variables
+// =========================================
+$bg: #14111f;
+$surface: #1f1b2e;
+$surface-2: #2a243d;
+$surface-dark: #171324;
+
+$text: #f3effa;
+$muted: #a69ec0;
+
+$accent: #7c5cff;
+$accent-soft: rgba(124, 92, 255, 0.14);
+$accent-border: rgba(124, 92, 255, 0.55);
+$accent-light: #ddd6fe;
+$accent-text: #c4b5fd;
+
+$success: #22c55e;
+$success-soft: rgba(34, 197, 94, 0.18);
+$success-soft-active: rgba(34, 197, 94, 0.22);
+$success-border: rgba(34, 197, 94, 0.45);
+$success-text: #86efac;
+
+$warning-soft: rgba(245, 158, 11, 0.22);
+$warning-border: rgba(245, 158, 11, 0.45);
+$warning-text: #fcd34d;
+
+$danger-border: rgba(239, 68, 68, 0.35);
+$danger-text: #fca5a5;
+
+$border: rgba(255, 255, 255, 0.1);
+$border-subtle: rgba(255, 255, 255, 0.08);
+$radius: 14px;
+
+// =========================================
+// 2. Base & Reset
+// =========================================
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: $bg;
+  color: $text;
+  line-height: 1.45;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 14px 14px 48px;
+}
+
+// =========================================
+// 3. Top Panel (Profile & Chart)
+// =========================================
+.top-panel {
+  background: linear-gradient(145deg, #27213c, $surface);
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 14px;
+}
+
+.profile-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.player-name {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.stat-box {
+  background: $surface-2;
+  border: 1px solid $border;
+  border-radius: 10px;
+  padding: 10px 12px;
+
+  .label {
+    display: block;
+    font-size: 0.75rem;
+    color: $muted;
+  }
+
+  .value {
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+}
+
+.chart-controls-split {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.chart-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: $surface-2;
+  border-radius: 10px;
+  padding: 6px;
+  border: 1px solid $border;
+}
+
+.chart-view-controls {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+
+// =========================================
+// 4. Data Bar & Navigation Tabs
+// =========================================
+.data-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.meta-text {
+  font-size: 0.75rem;
+  color: $muted;
+  margin-left: auto;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  background: $surface;
+  padding: 5px;
+  border-radius: 12px;
+  border: 1px solid $border;
+  margin-bottom: 14px;
+}
+
+.tab {
+  border: 0;
+  background: transparent;
+  color: $muted;
+  padding: 9px 6px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  &.active {
+    background: $accent;
+    color: #fff;
+  }
+}
+
+// =========================================
+// 5. Sections & Cards
+// =========================================
+.section-block {
+  margin-bottom: 18px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+
+  h2 {
+    margin: 0;
+    font-size: 1rem;
+  }
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: $surface;
+  border: 1px solid $border;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 8px;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.card-desc {
+  font-size: 0.82rem;
+  color: $muted;
+  margin-top: 2px;
+}
+
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: $muted;
+  margin-top: 4px;
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.inline-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dual-badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  flex-shrink: 0;
+  font-size: 0.85rem;
+}
+
+.badge-in {
+  color: $success-text;
+  font-weight: 700;
+}
+
+.badge-out {
+  color: $danger-text;
+  font-weight: 700;
+}
+
+.empty-state {
+  text-align: center;
+  color: $muted;
+  padding: 20px;
+  background: $surface;
+  border-radius: 12px;
+  border: 1px dashed $border;
+  font-size: 0.88rem;
+}
+
+// =========================================
+// 6. Buttons & Interactive Controls
+// =========================================
+.btn {
+  border: 1px solid $border;
+  background: $surface-2;
+  color: $text;
+  padding: 8px 12px;
+  border-radius: 9px;
+  font-size: 0.83rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+}
+
+.btn-primary {
+  background: $accent;
+  border-color: transparent;
+  color: #fff;
+}
+
+.btn-outline-accent {
+  background: $accent-soft;
+  border-color: $accent-border;
+  color: $accent-light;
+}
+
+.btn-plus {
+  min-width: 40px;
+  height: 40px;
+  font-size: 1.15rem;
+  background: $accent;
+  border-color: transparent;
+  color: #fff;
+}
+
+.btn-minus {
+  min-width: 40px;
+  height: 40px;
+  font-size: 1.15rem;
+  background: $surface-2;
+  border-color: $border;
+  color: $text;
+}
+
+// Tombol "+" khusus untuk membuat daftar baru (di header section)
+.btn-add-new {
+  min-width: 40px;
+  height: 40px;
+  font-size: 1.15rem;
+  background: $success-soft;
+  border-color: transparent;
+  color: $success-text;
+
+  &:hover {
+    background: rgba(34, 197, 94, 0.28);
+  }
+}
+
+.btn-ghost {
+  background: transparent;
+}
+
+.btn-small {
+  padding: 5px 9px;
+  font-size: 0.76rem;
+}
+
+.btn-danger {
+  color: $danger-text;
+  border-color: $danger-border;
+}
+
+.link-btn {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  color: $accent-text;
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &.danger {
+    color: $danger-text;
+  }
+}
+
+.check-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 2px solid $accent;
+  background: transparent;
+  color: #fff;
+  font-size: 1.1rem;
+  cursor: pointer;
+  flex-shrink: 0;
+
+  &.done {
+    background: $success;
+    border-color: $success;
+    color: #09150d;
+    font-weight: 700;
+  }
+}
+
+// =========================================
+// 7. Filter Chips & History Views
+// =========================================
+.chip-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 3px;
+  border-radius: 10px;
+  background: $surface-dark;
+  border: 1px solid $border-subtle;
+}
+
+.metric-chip,
+.range-chip,
+.display-chip {
+  border: 0;
+  background: transparent;
+  color: $muted;
+  padding: 5px 10px;
+  border-radius: 7px;
+  font-size: 0.77rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+// Filter Metrik (Poin / Uang) -> Hijau Emerald
+.metric-chip.active {
+  background: $success-soft-active;
+  color: $success-text;
+  box-shadow: inset 0 0 0 1px $success-border;
+}
+
+// Filter Periode / Waktu -> Ungu
+.range-chip.active {
+  background: $accent;
+  color: #fff;
+}
+
+// Filter Tampilan Riwayat (Aktivitas / Rekap Nilai) -> Amber
+.display-chip.active {
+  background: $warning-soft;
+  color: $warning-text;
+  box-shadow: inset 0 0 0 1px $warning-border;
+}
+
+.filters-box {
+  background: $surface;
+  border: 1px solid $border;
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+
+  .filter-label {
+    font-size: 0.76rem;
+    color: $muted;
+    min-width: 58px;
+  }
+}
+
+.date-range-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 4px;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-size: 0.75rem;
+    color: $muted;
+    flex: 1;
+    min-width: 130px;
+  }
+
+  input[type="date"] {
+    background: $surface-2;
+    border: 1px solid $border;
+    color: $text;
+    border-radius: 8px;
+    padding: 6px 8px;
+    font-size: 0.8rem;
+  }
+}
+
+.date-group {
+  margin-bottom: 14px;
+}
+
+.date-divider {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: $accent-text;
+  background: $surface-2;
+  border-left: 3px solid $accent;
+  padding: 6px 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  background: $surface;
+  border: 1px solid $border;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.summary-item {
+  background: $surface-2;
+  border-radius: 9px;
+  padding: 8px 10px;
+
+  .s-label {
+    display: block;
+    font-size: 0.73rem;
+    color: $muted;
+  }
+
+  .s-val {
+    font-size: 0.92rem;
+    font-weight: 700;
+  }
+}
+
+// =========================================
+// 8. Modals & Forms
+// =========================================
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 20;
+}
+
+.modal {
+  width: 100%;
+  max-width: 420px;
+  background: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 16px;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+
+  h3 {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+}
+
+.icon-btn {
+  background: transparent;
+  border: 0;
+  color: $muted;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  min-width: 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.84rem;
+  color: $muted;
+  min-width: 0; // mencegah grid item melebar melewati modal
+
+  input,
+  select {
+    width: 100%;
+    min-width: 0;
+    background: $surface-2;
+    border: 1px solid $border;
+    color: $text;
+    padding: 10px 12px;
+    border-radius: 9px;
+    font-size: 0.92rem;
+  }
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 4px;
+}

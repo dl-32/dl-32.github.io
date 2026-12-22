@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "version": "1.1",
+    "lastUpdated": "2026-12-22T14:57:00+07:00"
+  },
+  "profile": {
+    "name": "Petualang Demo",
+    "money": 2510000,
+    "points": 50,
+    "lastActiveDate": "2026-12-22"
+  },
+  "routines": [
+    {
+      "id": "rt-1",
+      "title": "Sarapan & minum air cukup",
+      "description": "Mulai hari dengan energi stabil",
+      "points": 1,
+      "checkedToday": false
+    },
+    {
+      "id": "rt-2",
+      "title": "Rapikan meja kerja & ruang",
+      "description": "Jaga area tetap bersih sebelum mulai",
+      "points": 1,
+      "checkedToday": false
+    },
+    {
+      "id": "rt-3",
+      "title": "Evaluasi catatan harian",
+      "description": "Cek progres dan rencana hari berikutnya",
+      "points": 1,
+      "checkedToday": false
+    }
+  ],
+  "jobs": [
+    {
+      "id": "jb-1",
+      "title": "Sesi kerja fokus",
+      "description": "Tekan + setiap blok waktu kerja selesai (+1 poin)",
+      "pointsPerClick": 1,
+      "todayCount": 0
+    },
+    {
+      "id": "jb-2",
+      "title": "Belajar & latihan mandiri",
+      "description": "Tekan + untuk setiap sesi belajar (+1 poin)",
+      "pointsPerClick": 1,
+      "todayCount": 0
+    }
+  ],
+  "rewards": [
+    {
+      "id": "rw-1",
+      "title": "Istirahat santai 30 menit",
+      "description": "Menonton atau rebahan tanpa gangguan",
+      "costType": "points",
+      "costAmount": 5,
+      "todayCount": 0
+    },
+    {
+      "id": "rw-2",
+      "title": "Jajan / minuman favorit",
+      "description": "Hadiah kecil setelah target tercapai",
+      "costType": "money",
+      "costAmount": 25000,
+      "todayCount": 0
+    }
+  ],
+  "combinedLogs": [
+    {
+      "id": "cb-demo-8",
+      "date": "2026-12-22",
+      "title": "Bonus Target Mingguan",
+      "description": "Contoh poin masuk setelah menyelesaikan target belajar",
+      "pointsDelta": 10,
+      "moneyDelta": 0,
+      "source": "manual"
+    },
+    {
+      "id": "cb-demo-7",
+      "date": "2026-12-22",
+      "title": "Belanja Kebutuhan Harian",
+      "description": "Contoh pengeluaran makan dan kebutuhan pokok",
+      "pointsDelta": 0,
+      "moneyDelta": -45000,
+      "source": "manual"
+    },
+    {
+      "id": "cb-demo-6",
+      "date": "2026-12-21",
+      "title": "Jajan Sore",
+      "description": "Contoh transaksi yang memakai poin sekaligus uang",
+      "pointsDelta": -5,
+      "moneyDelta": -15000,
+      "source": "manual"
+    },
+    {
+      "id": "cb-demo-5",
+      "date": "2026-12-20",
+      "title": "Proyek Sampingan",
+      "description": "Contoh pemasukan tambahan (data dummy)",
+      "pointsDelta": 15,
+      "moneyDelta": 250000,
+      "source": "manual"
+    },
+    {
+      "id": "cb-demo-4",
+      "date": "2026-12-18",
+      "title": "Langganan Internet",
+      "description": "Contoh tagihan rutin bulanan",
+      "pointsDelta": 0,
+      "moneyDelta": -150000,
+      "source": "manual"
+    },
+    {
+      "id": "cb-demo-3",
+      "date": "2026-12-15",
+      "title": "Hadiah Akhir Pekan",
+      "description": "Contoh klaim hiburan menggunakan poin",
+      "pointsDelta": -10,
+      "moneyDelta": -30000,
+      "source": "manual"
+    },
+    {
+      "id": "cb-demo-2",
+      "date": "2026-12-10",
+      "title": "Pemasukan Bulanan",
+      "description": "Contoh pemasukan utama bulanan (angka dummy)",
+      "pointsDelta": 0,
+      "moneyDelta": 1500000,
+      "source": "manual"
+    },
+    {
+      "id": "cb-demo-1",
+      "date": "2026-12-01",
+      "title": "Saldo Awal (Demo)",
+      "description": "Contoh saldo awal dan poin awal untuk tampilan grafik",
+      "pointsDelta": 40,
+      "moneyDelta": 1000000,
+      "source": "manual"
+    }
+  ],
+  "moneyLogs": [],
+  "pointLogs": [],
+  "dailySummary": {
+    "2026-12-01": {
+      "pointsIn": 40,
+      "pointsOut": 0,
+      "moneyIn": 1000000,
+      "moneyOut": 0
+    },
+    "2026-12-10": {
+      "pointsIn": 0,
+      "pointsOut": 0,
+      "moneyIn": 1500000,
+      "moneyOut": 0
+    },
+    "2026-12-15": {
+      "pointsIn": 0,
+      "pointsOut": 10,
+      "moneyIn": 0,
+      "moneyOut": 30000
+    },
+    "2026-12-18": {
+      "pointsIn": 0,
+      "pointsOut": 0,
+      "moneyIn": 0,
+      "moneyOut": 150000
+    },
+    "2026-12-20": {
+      "pointsIn": 15,
+      "pointsOut": 0,
+      "moneyIn": 250000,
+      "moneyOut": 0
+    },
+    "2026-12-21": {
+      "pointsIn": 0,
+      "pointsOut": 5,
+      "moneyIn": 0,
+      "moneyOut": 15000
+    },
+    "2026-12-22": {
+      "pointsIn": 10,
+      "pointsOut": 0,
+      "moneyIn": 0,
+      "moneyOut": 45000
+    }
+  }
+}
